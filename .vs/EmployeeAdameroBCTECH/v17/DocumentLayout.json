@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8F7914-959A-4700-B3CC-165F1E542DB5}|EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH.csproj|c:\\users\\angel\\source\\repos\\employeeadamerobctech\\employeeadamerobctech\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8F7914-959A-4700-B3CC-165F1E542DB5}|EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH.csproj|solutionrelative:employeeadamerobctech\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8F7914-959A-4700-B3CC-165F1E542DB5}|EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH.csproj|c:\\users\\angel\\source\\repos\\employeeadamerobctech\\employeeadamerobctech\\repository\\employeesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8F7914-959A-4700-B3CC-165F1E542DB5}|EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH.csproj|solutionrelative:employeeadamerobctech\\repository\\employeesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8F7914-959A-4700-B3CC-165F1E542DB5}|EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH.csproj|c:\\users\\angel\\source\\repos\\employeeadamerobctech\\employeeadamerobctech\\interface\\iemployeesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8F7914-959A-4700-B3CC-165F1E542DB5}|EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH.csproj|solutionrelative:employeeadamerobctech\\interface\\iemployeesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8F7914-959A-4700-B3CC-165F1E542DB5}|EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH.csproj|c:\\users\\angel\\source\\repos\\employeeadamerobctech\\employeeadamerobctech\\mappers\\employeesmappers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8F7914-959A-4700-B3CC-165F1E542DB5}|EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH.csproj|solutionrelative:employeeadamerobctech\\mappers\\employeesmappers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8F7914-959A-4700-B3CC-165F1E542DB5}|EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH.csproj|c:\\users\\angel\\source\\repos\\employeeadamerobctech\\employeeadamerobctech\\dto\\createemployeesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8F7914-959A-4700-B3CC-165F1E542DB5}|EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH.csproj|solutionrelative:employeeadamerobctech\\dto\\createemployeesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8F7914-959A-4700-B3CC-165F1E542DB5}|EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH.csproj|c:\\users\\angel\\source\\repos\\employeeadamerobctech\\employeeadamerobctech\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8F7914-959A-4700-B3CC-165F1E542DB5}|EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH.csproj|solutionrelative:employeeadamerobctech\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8F7914-959A-4700-B3CC-165F1E542DB5}|EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH.csproj|c:\\users\\angel\\source\\repos\\employeeadamerobctech\\employeeadamerobctech\\dto\\employeesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8F7914-959A-4700-B3CC-165F1E542DB5}|EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH.csproj|solutionrelative:employeeadamerobctech\\dto\\employeesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8F7914-959A-4700-B3CC-165F1E542DB5}|EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH.csproj|c:\\users\\angel\\source\\repos\\employeeadamerobctech\\employeeadamerobctech\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8F7914-959A-4700-B3CC-165F1E542DB5}|EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH.csproj|solutionrelative:employeeadamerobctech\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeAdameroBCTECH\\Program.cs",
+              "ToolTip": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH\\Program.cs",
+              "RelativeToolTip": "EmployeeAdameroBCTECH\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:34:26.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateEmployeesDto.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH\\Dto\\CreateEmployeesDto.cs",
+              "RelativeDocumentMoniker": "EmployeeAdameroBCTECH\\Dto\\CreateEmployeesDto.cs",
+              "ToolTip": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH\\Dto\\CreateEmployeesDto.cs",
+              "RelativeToolTip": "EmployeeAdameroBCTECH\\Dto\\CreateEmployeesDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:26:17.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "EmployeeAdameroBCTECH\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "EmployeeAdameroBCTECH\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:19:54.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH\\Repository\\EmployeesRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeAdameroBCTECH\\Repository\\EmployeesRepository.cs",
+              "ToolTip": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH\\Repository\\EmployeesRepository.cs",
+              "RelativeToolTip": "EmployeeAdameroBCTECH\\Repository\\EmployeesRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:16:48.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEmployeesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH\\Interface\\IEmployeesRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeAdameroBCTECH\\Interface\\IEmployeesRepository.cs",
+              "ToolTip": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH\\Interface\\IEmployeesRepository.cs",
+              "RelativeToolTip": "EmployeeAdameroBCTECH\\Interface\\IEmployeesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:14:35.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeesMappers.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH\\Mappers\\EmployeesMappers.cs",
+              "RelativeDocumentMoniker": "EmployeeAdameroBCTECH\\Mappers\\EmployeesMappers.cs",
+              "ToolTip": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH\\Mappers\\EmployeesMappers.cs",
+              "RelativeToolTip": "EmployeeAdameroBCTECH\\Mappers\\EmployeesMappers.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:10:59.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeesDto.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH\\Dto\\EmployeesDto.cs",
+              "RelativeDocumentMoniker": "EmployeeAdameroBCTECH\\Dto\\EmployeesDto.cs",
+              "ToolTip": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH\\Dto\\EmployeesDto.cs",
+              "RelativeToolTip": "EmployeeAdameroBCTECH\\Dto\\EmployeesDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:10:04.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeAdameroBCTECH\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\ANGEL\\source\\repos\\EmployeeAdameroBCTECH\\EmployeeAdameroBCTECH\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeAdameroBCTECH\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T18:48:15.908Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

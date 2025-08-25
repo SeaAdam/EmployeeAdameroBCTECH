@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "EmployeeAdameroBCTECH.Controllers.EmployeesController",
+    "Method": "CreateEmployees",
+    "RelativePath": "employees",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "createEmployeesDto",
+        "Type": "EmployeeAdameroBCTECH.Dto.CreateEmployeesDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EmployeeAdameroBCTECH.Controllers.EmployeesController",
+    "Method": "GetAllEmployees",
+    "RelativePath": "employees",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
